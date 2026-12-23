@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcelin Mulibya-Lukindula, développeur senior et administrateur système</title>
+<meta name="description" content="Portfolio de Marcelin Mulibya-Lukindula, ingénieur logiciel à Bujumbura : développement full-stack, API, administration systèmes.">
+<meta property="og:title" content="Marcelin Mulibya-Lukindula, ingénieur logiciel">
+<meta property="og:description" content="Développement full-stack, API et administration systèmes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f6;--card:#fff;--ink:#0d2b36;--mute:#4d6670;--lake:#0f4c5c;--on:#fff;--copper:#b4632c;--line:#d3dfe1}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0a1d25;--card:#102a34;--ink:#e6f0f1;--mute:#9db5bc;--lake:#7cc4cf;--on:#08202a;--copper:#e59a62;--line:#21434f}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--bg);color:var(--ink);font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--lake);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.w{width:min(1060px,100% - 2.5rem);margin:auto}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .w{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;padding:.8rem 0}
+nav a{text-decoration:none;font-weight:600}
+nav b{margin-right:auto}
+header{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center;padding:4.5rem 0}
+h1{font-size:clamp(2.5rem,6.5vw,4.6rem);font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+.role{font-size:1.4rem;color:var(--copper);font-weight:600;margin:1rem 0}
+header p{max-width:34rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{padding:.7rem 1.3rem;border:2px solid var(--lake);border-radius:6px;text-decoration:none;font-weight:600}
+.btn.main{background:var(--lake);color:var(--on)}
+.photo{position:relative;aspect-ratio:4/5;width:100%;max-width:340px;justify-self:center;border-radius:200px 200px 12px 12px;background:var(--lake);color:var(--on);display:grid;place-items:center;font:800 4.5rem "Bricolage Grotesque",sans-serif;box-shadow:16px 16px 0 var(--copper)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:inherit}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:2.1rem;margin-bottom:1.8rem}
+.job{display:grid;grid-template-columns:13rem 1fr;gap:2rem;padding-bottom:2rem}
+.job time{color:var(--mute);font-weight:600}
+.job h3{font-size:1.3rem}
+.job h3+p{color:var(--copper);font-weight:600;margin-bottom:.4rem}
+ul{padding-left:1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.4rem}
+.box h3{font-size:1.15rem;margin-bottom:.5rem}
+footer{background:var(--lake);color:var(--on);padding:4rem 0 2rem}
+footer a{color:var(--on)}
+footer p{margin-top:.6rem}
+@media(max-width:720px){header{grid-template-columns:1fr;padding:2.5rem 0}.photo{order:-1;max-width:240px}.job{grid-template-columns:1fr;gap:.3rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Marcelin M.</b><a href="#profil">Profil</a><a href="#experience">Expérience</a><a href="#competences">Compétences</a><a href="#formation">Formation</a><a href="#contact">Contact</a></div></nav>
+
+<main class="w">
+<header>
+<div>
+<h1>Marcelin Mulibya-Lukindula</h1>
+<p class="role">Développeur senior et administrateur système</p>
+<p>Je conçois des applications sécurisées et évolutives, de l’interface jusqu’au serveur qui les héberge. Basé à Bujumbura, au Burundi.</p>
+<div class="btns"><a class="btn main" href="#contact">Me contacter</a><a class="btn" href="https://github.com/marcelin243/">Voir mon GitHub</a></div>
+</div>
+<!-- Photo : placez un fichier nommé photo.jpg à côté de index.html -->
+<div class="photo">MM<img src="photo.jpg" alt="Portrait de Marcelin Mulibya-Lukindula" onerror="this.remove()"></div>
+</header>
+
+<section id="profil">
+<h2>Profil</h2>
+<div class="grid">
+<p>Ingénieur logiciel titulaire d’un Master en Génie Logiciel, j’interviens sur toute la chaîne de développement : interfaces, architecture back-end, API REST, bases de données SQL et versioning.</p>
+<p>Ma double compétence en développement et en administration systèmes me permet d’intégrer des systèmes hétérogènes, d’optimiser les performances et de documenter les déploiements. J’utilise aussi l’IA et les modèles de langage pour automatiser les processus.</p>
+</div>
+</section>
+
+<section id="experience">
+<h2>Expérience</h2>
+<div class="job"><time>Depuis 2026</time><div><h3>Enseignant en science informatique</h3><p><a href="https://manuels-scolaires-rdc.com/universite/etablissement/undt-universite-notre-dame-de-tanganyika-a-uvira/">Université Notre-Dame du Tanganyika, Uvira</a></p></div></div>
+<div class="job"><time>Depuis novembre 2024</time><div><h3>Assistant IT</h3><p><a href="https://www.tabassam-vijijini.org/">ONG Tabassam Vijijini</a></p><ul><li>Optimisation des processus informatiques et protection des données.</li><li>Stratégie d’intégration technologique pour la continuité des services.</li></ul></div></div>
+<div class="job"><time>Depuis octobre 2024</time><div><h3>Assistant IT</h3><p><a href="https://www.linkedin.com/company/jatukik-providence-foundation/">Jatukik Providence Foundation, USA et RDC</a></p><ul><li>Transformation numérique et sécurisation des flux de données.</li><li>Assistance technique, prévention des incidents et accompagnement des équipes.</li></ul></div></div>
+<div class="job"><time>Depuis 2024</time><div><h3>Consultant développeur</h3><p><a href="https://algiacademie.org/">GouvCheck RD Congo (Integrity Lab et ALGI)</a></p><ul><li>Plateformes de gestion pour la gouvernance et l’enseignement.</li><li>Sécurité applicative, contrôle des accès, maintenance et support.</li></ul></div></div>
+<div class="job"><time>Depuis juillet 2023</time><div><h3>Chef d’équipe adjoint, développeur full-stack</h3><p><a href="https://mediabox.bi/">MediaBox Burundi</a></p><ul><li>API REST sécurisées, intégration de SIG et de KoboToolbox.</li><li>Données en temps réel, CI/CD, tests d’intégration et validation des versions.</li></ul></div></div>
+<div class="job"><time>Janvier 2022 à mars 2025</time><div><h3>Administrateur systèmes et développeur</h3><p><a href="https://www.facebook.com/katecgroup/">KATECH, Burundi</a></p><ul><li>Applications web de gestion financière et administrative.</li><li>Administration des réseaux, serveurs et infrastructure IT.</li></ul></div></div>
+<div class="job"><time>2023</time><div><h3>Secrétaire à l’Examen d’État (hors session)</h3><p>Centre Bujumbura 4, Inspection principale provinciale du Sud-Kivu 2</p></div></div>
+<div class="job"><time>2021 à 2023</time><div><h3>Formateur et administrateur de serveurs</h3><p><a href="https://fida.fi/en/about-fida/our-global-work/development-humanitarian-work/development-cooperation/development-work-in-burundi/">FIDA International Burundi</a></p><ul><li>Serveurs de centralisation et de stockage sécurisé des données de terrain.</li><li>Formation des utilisateurs et maintenance d’applications mobiles de suivi-évaluation.</li></ul></div></div>
+</section>
+
+<section id="competences">
+<h2>Compétences</h2>
+<div class="grid">
+<div class="box"><h3>Back-end</h3><p>Python (Django, DRF), JavaScript (Node.js), PHP, Java, Redis, Celery, cache et tâches asynchrones.</p></div>
+<div class="box"><h3>Front-end et mobile</h3><p>HTML5, CSS3, JavaScript, React.js, React Native, Tailwind CSS.</p></div>
+<div class="box"><h3>API et données</h3><p>REST, SOAP, JWT, XML, JSON, OpenAPI/Swagger, PostgreSQL, MySQL, MongoDB, modélisation et optimisation SQL.</p></div>
+<div class="box"><h3>DevOps et systèmes</h3><p>Linux, Windows Server, Apache, Nginx, Docker, Docker Compose, Git, GitHub Actions, CI/CD, réseaux LAN et Wi-Fi, sauvegarde et restauration.</p></div>
+<div class="box"><h3>Sécurité et qualité</h3><p>OWASP, authentification, autorisation, architecture modulaire, Cucumber, Jest, Pytest, Ruff, Bandit, pip-audit.</p></div>
+<div class="box"><h3>IA, ERP et support</h3><p>Chatbots intelligents, SAP, KoboToolbox, dépannage et maintenance du parc informatique.</p></div>
+</div>
+</section>
+
+<section id="formation">
+<h2>Formation et langues</h2>
+<div class="job"><time>2022 à 2025</time><div><h3>Master en Génie Logiciel</h3><p>Programme de Master Interuniversitaire, Bujumbura</p></div></div>
+<div class="job"><time>Janvier 2022</time><div><h3>Baccalauréat en Maintenance informatique et réseaux</h3><p>Université Sagesse d’Afrique, Bujumbura</p></div></div>
+<div class="job"><time>Août 2017</time><div><h3>Diplôme d’État en Commerciale informatique</h3><p>Complexe Scolaire Mama Mulezi, Goma</p></div></div>
+<p>Kiswahili (langue maternelle), français (excellent), anglais (bon). Références disponibles sur demande.</p>
+</section>
+</main>
+
+<footer id="contact"><div class="w">
+<h2>Travaillons ensemble</h2>
+<p>E-mail : <a href="mailto:marcellinlukindula@gmail.com">marcellinlukindula@gmail.com</a></p>
+<p>Téléphone et WhatsApp : <a href="tel:+25772138039">+257 72 13 80 39</a></p>
+<p>GitHub : <a href="https://github.com/marcelin243/">github.com/marcelin243</a></p>
+<p>© 2026 Marcelin Mulibya-Lukindula</p>
+</div></footer>
+</body>
+</html>
